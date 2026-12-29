@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{Negocio}: {qué ofrece}</title>
+<meta name="description" content="{Qué es, para quién y qué consigue, en una o dos frases.}">
+<meta property="og:title" content="{Negocio}">
+<meta property="og:description" content="{La misma idea, más corta.}">
+<meta property="og:image" content="{https://dominio/compartir.jpg, 1200×630}">
+<meta name="theme-color" content="#F4F1EA">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="estilo.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="movimiento.js" defer></script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="barra">
+  <a class="marca" href="#">{Negocio}</a>
+  <a class="boton" href="#accion">{Acción}</a>
+</header>
+
+<main id="contenido">
+  <section class="heroe">
+    <div>
+      <h1 data-palabras>{Lo que consigue el cliente, en pocas palabras}</h1>
+      <p class="entrada" data-entra>{Qué es y para quién, en una frase concreta.}</p>
+      <a class="boton" href="#accion" data-entra>{Acción}</a>
+    </div>
+    <!-- El objeto principal. Con <img>, pon width, height y alt. -->
+    <div class="objeto" role="img" aria-label="{Descripción del objeto principal}"></div>
+  </section>
+
+  <section class="seccion">
+    <h2 data-palabras>{Cómo funciona}</h2>
+    <ol class="rejilla" data-luz>
+      <li class="ficha" data-entra><h3>{Paso uno}</h3><p>{Qué hace el cliente y qué recibe.}</p></li>
+      <li class="ficha" data-entra><h3>{Paso dos}</h3><p>{Qué hace el cliente y qué recibe.}</p></li>
+      <li class="ficha" data-entra><h3>{Paso tres}</h3><p>{Qué hace el cliente y qué recibe.}</p></li>
+    </ol>
+  </section>
+
+  <section class="seccion">
+    <h2 data-palabras>{Preguntas antes de decidir}</h2>
+    <details><summary>{La duda que más frena}</summary><p>{Respuesta directa.}</p></details>
+    <details><summary>{La segunda}</summary><p>{Respuesta directa.}</p></details>
+  </section>
+
+  <section class="seccion cierre" id="accion">
+    <h2 data-palabras>{La misma promesa, para cerrar}</h2>
+    <a class="boton" href="{enlace real}">{Acción}</a>
+  </section>
+</main>
+
+<footer><p>{Contacto y datos legales reales}</p></footer>
+</body>
+</html>

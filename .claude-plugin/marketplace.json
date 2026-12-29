@@ -1,0 +1,8 @@
+{
+  "name": "kit-landing-logo",
+  "owner": { "name": "ghernandezr" },
+  "description": "Skills en español para hacer logos y landing pages con Claude Code.",
+  "plugins": [
+    { "name": "kit-landing-logo", "source": "./", "description": "Skills crear-logo y landing-pages." }
+  ]
+}

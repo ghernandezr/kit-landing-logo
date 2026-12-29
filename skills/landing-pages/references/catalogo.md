@@ -1,0 +1,180 @@
+# Catálogo del repositorio MengTo/Skills (foto del 2026-12-28, MIT)
+
+Nombre y descripción de lo que NO está ya en `piezas/`. Para traer una: ver «Traer otra pieza» en SKILL.md.
+
+- 3d/3d-cloth-material | Build convincing woven cloth in Three.js, with a thread-level weave normal map, sheen and anisotropic highlights, folds that never
+- 3d/3d-construction-sequence | Animate existing Three.js architecture or equipment assembling from a structural wireframe into finished solids. Use for a replaya
+- 3d/3d-falling-leaves | Build recognizable falling leaves in world space using instanced geometry, independent tumble, coupled sideways drift, shared wind
+- 3d/3d-floorplan-intro | >-
+- 3d/3d-four-seasons | Add coordinated spring, summer, fall, and winter states to a 3D scene, blending foliage, sunlight, sky, ground materials, snow, an
+- 3d/3d-harbour-water | Build sheltered waterfronts in Three.js with depth-aware reflections of docks and signs, rain rings, boats that ride the swell, an
+- 3d/3d-high-poly-models | Create or integrate highly detailed 3D models with smooth silhouettes, shaped surfaces, believable bevels, and close-up geometry, 
+- 3d/3d-high-resolution-textures | Build sharp, physically coherent high-resolution materials for 3D rendering with appropriate PBR maps, texel density, UV direction
+- 3d/3d-kasumidera-ultra-realism | Build or art-direct walkable Three.js environments in Kasumidera’s painterly ultra-realism style. Use for warm weathered architect
+- 3d/3d-metal-material | Build hyperrealistic PBR metal in Three.js: steel, brass, gold, copper and iron as true conductors (metalness 1, measured F0 tint,
+- 3d/3d-modular-buildings | Model human-scale buildings for a real-time 3D environment. Use for believable streets, waterfront districts, modular facades, ent
+- 3d/3d-orbit-inspect-demo | Make a 3D object lean around on hover and open a full inspect view on click. Hover is a damped, bounded camera lean; click lifts t
+- 3d/3d-paper-material | Build a paper sheet in Three.js that reads as paper up close — washi, cotton rag or kraft with baked fibre and tooth relief, laid 
+- 3d/3d-retina-resolution | Render a 3D canvas sharply on Retina and HiDPI displays, including explicit 200 percent resolution, synchronized renderer and post
+- 3d/3d-sky-background | Create a camera-correct sky background for a 3D scene with a procedural atmosphere or panorama, horizon haze, aligned sunlight, an
+- 3d/3d-sky-rays | Add sun shafts and crepuscular rays to a Three.js or equivalent 3D scene, using scene occlusion, a projected sun position, control
+- 3d/3d-ultra-realistic-water | Build an ultra-realistic open ocean in Three.js with a deep-water Gerstner spectrum shaded per pixel from analytic derivatives, ea
+- 3d/3d-underwater-god-rays | Add volumetric underwater god rays to a Three.js scene, marching one drifting swell field along every view ray at half resolution 
+- 3d/3d-virtual-tour | Build guided and interactive virtual tours through a 3D environment with authored camera paths, room and floor-plan navigation, or
+- 3d/3d-wood-lighting-scorecard | Light carved wood in a dark room in three.js, with procedural grain and pores, one warm key through a window, soft shadows that to
+- 3d/3d-wood-material | Build convincing timber for Three.js as one procedural MeshPhysicalMaterial with growth rings, cathedral figure, pores, medullary 
+- 3d/animate-a-station-sign | Build an illuminated station sign in a Three.js room with a Japanese title, sweeping text changes, cached weather and air quality.
+- 3d/animate-ashwyrm-moves | Retarget, bake and audit the 25-action Ashwyrm or Ivory Knight motion library on another HumGen character in Blender. Use for reve
+- 3d/animate-procedural-birds | Build and animate a small bird in Three.js with a recognizable species silhouette, folding wings, independent head and tail motion
+- 3d/build-a-cyberpunk-room | Build a compact, explorable cyberpunk room in Three.js with practical lighting, a lived-in workbench, a moving exterior and walk-u
+- 3d/build-ashwyrm-character | Build or repair an Ashwyrm-style modular fantasy character from approved art, separate Tripo meshes and a HumGen or Rigify bind. U
+- 3d/build-readable-3d-books | Build an interactive bookshelf in a 3D scene. Use when a visitor should be able to lift a physical book, read illustrated spreads,
+- 3d/control-camera-lenses | Add photographic focal length, sensor fit, subject tracking and depth-aware shallow focus to a Three.js scene. Use for lens select
+- 3d/endless-riding-parallax | Use for motorcycle rides and endless runners that need nearby ground to pass quickly while a distant castle or mountain range move
+- 3d/forest-floor-specimen | Model an animated 3D botanical study with fern fronds, folded pinnae, a moss cushion and grounded stones for a light editorial Jo
+- 3d/inspect-game-cartridges | Build a collectible game cartridge in Three.js that lifts from a shelf, turns through 360 degrees and returns to its slot. Use for
+- 3d/light-a-threejs-workspace | Construct a procedural Three.js desk interior with textured furniture, a window and blinds, shadowed volumetric daylight, and coup
+- 3d/light-shallow-focus-groves | Compose a three-dimensional woodland behind a portrait or product hero. Use for sunlit leaves, canopy-cut god rays in morning mist
+- 3d/model-retro-consoles | Model a display of vintage consoles, wired controllers and a beige CRT computer in Three.js. Use for close inspection of molded pl
+- 3d/model-threejs-control-icons | Model and light detailed Three.js icons for small interface controls. Use for miniature objects, physically based materials, and a
+- 3d/perching-butterfly | Animate a small 3D butterfly that banks in flight, approaches an actual plant surface, settles with hinged wings and takes off wh
+- 3d/project-depth-mapped-layers | Build a camera-projected 2.5D scene from a still and registered depth, normals, roughness and subject mattes. Use for image-to-Ble
+- 3d/relight-layers-in-blender | Light and animate camera-projected scene layers in Blender with a moving raking key, mouse-driven cast shadows, wet reflections an
+- 3d/relight-painted-surfaces | Add pointer-driven lighting to a 2D painting, sprite, or holographic card using separate depth, normal, and roughness maps. Use fo
+- 3d/ride-particles-and-clouds | Use for forward motion through pollen, seeds or rain below moving 3D cloud layers. Tie the atmosphere to the terrain and the light
+- 3d/rig-modular-characters | Turn an existing character design into a modular, animated 3D character with separate face and hair, fitted armor, a Blender contr
+- 3d/scroll-3d-scene-tour | >-
+- 3d/scroll-fisheye-dolly-zoom | Use for a scroll or pinch camera that widens from a normal lens into a mild fisheye while the rider, vehicle or portrait stays fra
+- 3d/sculpt-wax-seals | Make a floating, hand-pressed wax logo in Three.js with an incised mark, rolled edges, subtle morphs and thickness-dependent sunli
+- 3d/simulate-character-cloth | Make a character's sash, scarf, cape or layered clothing feel like fabric in Blender and in a GLB viewer. Use for Ashwyrm cloth, p
+- 3d/stage-3d-portraits | Fit and light an interactive, shoulder-cropped 3D portrait in Blender and Three.js. Use when eyes, separate fingers and accessorie
+- 3d/woodland-chapter-cameras | Stage a live Three.js valley with a creek, instanced trees and layered fog across a hero, story chapter and footer using distinct
+- illustration/illustration-bold-pop | Draws hand-authored SVG spot illustrations in a bold pop-geometric style for design and coding scenes. Identifying traits: a thick
+- illustration/illustration-flat | Draws flat vector illustrations as SVG cards (480x360): slim, long-limbed people acting out one design or coding moment with one h
+- illustration/illustration-flat-with-black | Draws flat vector spot illustrations of tall, long-legged people doing design and coding things, with solid black as a main colour
+- illustration/illustration-framed-panel | Draws original design-and-coding scenes as SVG cards (480x360) in a framed-panel cartoon style. Identifying traits are a soft past
+- illustration/illustration-grainy-gouache | Draws original cosy animal scenes as hand-authored SVG cards (480x360) in a grainy gouache, risograph-like style. Identifying trai
+- illustration/illustration-halftone-line | Draws hand-authored SVG spot illustrations in a halftone line style for design and coding scenes. Identifying traits are a confide
+- illustration/illustration-ink-sketch | Draws hand-inked cartoon critters and living objects as SVG cards (480x360), each acting out a coding or design idea. Identified b
+- illustration/illustration-isometric-mono | Draws true-isometric diorama illustrations of developer and design workspaces in one green ramp, generated as SVG with a bundled s
+- illustration/illustration-isometric-v2 | Draw original isometric technical cutaways of real mechanisms for articles, documentation and product explainers. Use precise fine
+- illustration/illustration-line-interior | Draws original hand-written SVG spot scenes in the Line interior style, wide airy rooms or terraces where slim, realistic people d
+- illustration/illustration-one-line | Draws original hand-written SVG spot illustrations in the One-line style, joyful action figures doing design and coding work. One 
+- illustration/illustration-outlined-cartoon | Draws original hand-authored SVG spot illustrations in an outlined cartoon style for design and coding subjects. Identifying trait
+- illustration/illustration-teal-spot | Draws original spot illustrations of one hero object as SVG cards (480x360) in a teal-on-white style. Identifying traits are a sin
+- illustration/illustration-two-colour-brush | Draws original design and coding scenes as hand-authored SVG cards (480x360) in a two-colour brush-marker style. Identifying trait
+- illustration/illustration-vintage-emblem | Draws original hand-authored SVG badge illustrations in a vintage emblem style for design and coding subjects. Identifying traits:
+- media/aura-asset-images | Use when you need high-quality stock-style images from Aura Assets (aura.build/assets) similar to Unsplash for design mockups and
+- media/create-ai-avatar | Make an AI avatar of yourself that looks and sounds like you. A HeyGen digital twin trained on a couple of minutes of your own foo
+- media/digital-twin | Build a digital twin of yourself, meaning photoreal stills of you in your own real room, talking video clips of you, and lines in 
+- media/html-explainer-video | Turn a product, a feature or an idea into a finished one-minute explainer video in any look: a script (hook, benefit, quick tutor
+- media/html-reel | Turn a tweet, a video, a YouTube video or a landing page into a 9:16 reel (Instagram Reels, TikTok, Shorts) that says what the sou
+- media/unsplash-asset-images | Use when you need to pick high-quality Unsplash images for product/design assets (avatars, headshots, portraits, large website bac
+- media/url-to-motion-design | Turn a launch film, product video or post at a URL (an X or Twitter post, YouTube, Vimeo, a direct video link) into Fil HTML moti
+- ui/audit-ai-design-slop | Audit websites, apps, screenshots, mockups, and design code for harmful AI-design clichés, generic generated defaults, and establi
+- ui/black-liquid-glass | Build near-black, scene-refracting buttons and popovers over a live WebGL hero. Use for white-label glass controls with locally li
+- ui/design-first-ui-prompting | Use when you need design-first, spec-driven, skimmable prompts for UI generation. Covers prompt structure, constraints, variations
+- ui/moss-glass-controls | Build Sylva-style dark glass action pills and woodland cards with an inset rim, pale icon well and a gradient that travels around
+- ui/segmented-field-menu | Create an inset upper-right navigation dock with compact icon-and-label segments, a pale selected segment and a matching footer d
+- ui/shade-glass-button-press | Add fingertip-local press deformation and a refractive release wave to a glass button. Use for taps, held presses, rim shimmer, an
+- ui/slipstream-captions | Recreate the Slipstream cyberpunk caption UI for video lower thirds, Blender breakdowns, or compact web annotations. Use for JetBr
+- web-design/add-mouse-driven-orbit | Add restrained mouse-driven orbit and parallax depth to a Three.js hero by damping one pointer target and splitting it across came
+- web-design/add-shader-cursor-trail | Add the Shaders WebGPU mouse effect used for the Tidal Commons hero: a white twinkling halftone cursor trail driven by ChromaFlow
+- web-design/agency-grid-layout-minimal | Create a minimal agency design system with a disciplined editorial grid, oversized typography, quiet uppercase utility labels, re
+- web-design/align-diagonal-guides | Align vertical guide lines to responsive content edges. Join them with mirrored SVG diagonals, precisely centered outline squares 
+- web-design/animate-ink-landscapes | Reveal a landscape drawing in irregular brush passes on scroll, then settle into the finished wash. Use for illustrated hero and f
+- web-design/animation-on-scroll | Create an on-scroll animation trigger using IntersectionObserver with Tailwind-friendly animation classes and keyframes. Use when 
+- web-design/atmosphere-background | Create a dark atmospheric background with drifting vertical light folds, screen-blended glow, and a concentrated luminous corner 
+- web-design/background-grid-webgl | Create a perspective WebGL background grid with fading lines, subtle particle haze, slow forward drift, and gentle camera paralla
+- web-design/beam-glow-states | Create React loading, processing, selected, current, focus, and pressed states with the border-beam package's animated edge glow. 
+- web-design/blue-cloudy-clean-modern | Create a clean modern design system with a luminous blue sky atmosphere, soft drifting cloud light, minimal white framing, and se
+- web-design/blue-laser-clean-glass-layout | Create a clean dark glass layout system with a thin blue laser atmosphere, frosted premium shells, and polished dashboard structu
+- web-design/book-serif-index | Create an archival book-reader design system with serif-led pages, mono index navigation, aged paper surfaces, margin notes, and 
+- web-design/bright-green-tech-system-webgl | Create a bright-green technical design system with structured split layouts, hard-framed dark surfaces, mono utility labels, and 
+- web-design/build-awwwards-quality-sites | Art-direct and implement distinctive, motion-rich marketing, editorial, portfolio, and landing websites with original reference-in
+- web-design/build-interactive-particle-trail | Build a cursor or touch particle interaction that emits by distance along the traveled segment into a recycled GPU point pool, wit
+- web-design/build-threejs-scroll-worlds | Build rich, scroll-controlled real-time Three.js experiences as one persistent 3D world whose camera, lighting, atmosphere, materi
+- web-design/build-wireframe-scan-reveal | Reveal Three.js geometry with an expanding world-space scan whose wire cage leads the solid surface, then burns away. Use for wire
+- web-design/cinematic-gsap-lenis-motion-system | Create premium cinematic web motion systems with GSAP, ScrollTrigger, and Lenis. Use for luxury editorial websites, creative studi
+- web-design/cinematic-scroll-storytelling | Create cinematic scroll-driven landing pages with Lenis smooth scrolling, GSAP ScrollTrigger, scroll-linked progression, staggered
+- web-design/clean-minimal-beige-light-mode | Create a clean minimal beige light-mode design system with warm neutral shells, quiet process grids, restrained accent color, and
+- web-design/cobejs | Use when adding a lightweight interactive globe with cobe (canvas setup, markers, interaction, performance, integration with React
+- web-design/company-logos | Use Iconify Simple Icons logos (64x64) instead of text logos."
+- web-design/compose-a-woodland-landing-page | Compose a Sylva-style botanical landing page as a six-chapter field guide, alternating light editorial spreads, dark participatio
+- web-design/container-lines | Add vertical container-size guide lines with mini corner squares for precise, structured web layouts. Use when asked for container
+- web-design/corner-diagonals | Apply diagonal-cut corners and chamfered edges to buttons, cards, panels, and container shells. Use when a design needs precise ge
+- web-design/corner-lasers | Create a corner-anchored laser composition with thin beams, a bright emitter node, bloom, and atmospheric glow or fog."
+- web-design/create-photo-grid-ripples | Give a flat photograph a 3D appearance using a depth-warped triangular grid, hover highlights and a click or tap that scatters dot
+- web-design/dark-blue-contrasting-clean | Create a dark-blue clean design system with strong contrast, cobalt gradient feature blocks, crisp framed structure, and restrain
+- web-design/dark-glass-clean-layout | Create a dark glass layout system with frosted premium shells, clean multi-column workspace structure, floating data cards, and r
+- web-design/design-neoclassical-pages | Translate painted and engraved references into responsive neoclassical landing pages with paper surfaces, editorial type and worki
+- web-design/dither-ascii-ink-hover | Reveal warm dither dots and ASCII marks beneath the pointer on an illustration using intersecting CSS masks. Use for a printed, ho
+- web-design/dither-laser-dark-mode | Create a dark premium design system that combines near-black surfaces, subtle ordered-dither texture, and a thin accent-colored l
+- web-design/documentary-brutalist-agency | Create or redesign creative agency, production studio, architecture, culture, and portfolio websites with billboard typography, ha
+- web-design/editorial-portfolio-chapters | Create or redesign creative-studio, agency, photographer, artist, and portfolio websites where project work leads the story. Use f
+- web-design/editorial-service-booking | Create or redesign appointment-based service websites for salons, barbers, spas, wellness studios, clinics, and hospitality brands
+- web-design/editorial-tech | Blend editorial magazine composition with precision product-tech detailing using asymmetrical grids, cinematic media bands, mono 
+- web-design/falling-leaves | Build falling leaves that read as leaves, with each one tumbling on its own axis so it presents a face, thins to an edge, and open
+- web-design/fire-paper-loader | Build a burning-paper ring loader whose GLSL flame is drawn by a Worker on an OffscreenCanvas started from the head, so a main thr
+- web-design/fold-origami-lettering | Turn a supplied hero title into folded-paper lettering and animate selected facets around real creases. Use for a custom origami w
+- web-design/framed-grid-layout | Create minimal framed grid layouts with thin visible boundary lines, L-shaped corner brackets, subtle diagonal line texture, and s
+- web-design/framed-tech-dark-border-gradient | Create a framed dark technical design system with border-gradient shells, asymmetrical grid panels, mono utility labeling, and re
+- web-design/funky-purple-container-tech | Create a dark container-led technical design system with fuchsia-purple accents, layered rounded shells, crisp frame lines, and p
+- web-design/generate-ledger-logo-register | Generate a family of original fictional wordmarks on a Seedream contact sheet, extract transparent assets, and present them as a p
+- web-design/glass-dark-mode-clock | Create a dark glass design system with frosted shells, soft beam grids, circular clock-like calibration dials, and precise sci-fi
+- web-design/glass-dark-ui | Build dark-mode glassmorphism interfaces with readable contrast, frosted surfaces, and gradient borders using a pseudo-element mas
+- web-design/globe-gl | Use when implementing globe.gl (Globe.GL) for 3D globe data visualization with WebGL/ThreeJS, including setup, data layers (points
+- web-design/globe-particles | Create a globe-like 3D particle visualization with a dense luminous spherical core and thinner orbital ring or flattened disc. Use
+- web-design/gooey-blob-system | Create a gooey blob system using SVG filters where multiple shapes merge into a single fluid form. Use overlapping circles combin
+- web-design/gsap | Use when you need to add or debug professional web animations with GSAP (timelines, ScrollTrigger, stagger, transforms) in HTML/CS
+- web-design/gsap-scrolltrigger-storytelling | Build cinematic sticky product storytelling with GSAP ScrollTrigger, progressive UI reveals, scroll-synced animation, smooth inte
+- web-design/high-contrast-skeuomorphic-clean | Create a high-contrast clean skeuomorphic design system with molded dark surfaces, crisp light separation, tactile inset depth, a
+- web-design/image-first-grid-layout | Create an image-led grid design system with full-bleed photography, structural guide lines, anchored content blocks, and restrain
+- web-design/image-to-code | Elite website image-to-code skill for Codex. For visually important web tasks, it must first generate the design image(s) itself, 
+- web-design/ink-brush-heading | >-
+- web-design/light-mode-paper-technical | Create a light-mode technical design system with warm paper surfaces, dark outer framing, subtle diagonal texture, precise bracke
+- web-design/liquid-metal-border | Add and tune animated liquid-metal WebGL borders with the React `metal-fx` package. Use when buttons, icon controls, chips, tabs, 
+- web-design/marquee-loop | Apply seamless infinite marquee loops using duplicated items."
+- web-design/masked-reveal | Create masked staggered word reveals on scroll with GSAP ScrollTrigger. Use when headings, hero copy, section titles, or editorial
+- web-design/matterjs | Use when implementing 2D physics interactions with Matter.js, including Engine/World setup, Render/Runner configuration, adding bo
+- web-design/mesh-gradient-dark-blue-clean | Create a futuristic, premium, clean dark-blue mesh-gradient design system across background rendering, hero shell, navigation, flo
+- web-design/neoclassical-ledger-ui | Design parchment editorial interfaces with neoclassical object paintings, ledger typography and printed rules. Use for art-directe
+- web-design/nested-container-clean-agency | Create a clean agency design system built from nested containers, with an outer editorial shell, inset dark feature blocks, round
+- web-design/nested-container-frames | Create a container-in-container layout system using nested frames. Use an outer centered container with visible vertical boundary
+- web-design/number-details | Add decorative 01, 02, 03 numeric detail markers."
+- web-design/operational-enterprise-ai | Create or redesign enterprise AI, automation, security, and operations product pages that explain system boundaries, approvals, au
+- web-design/orange-clean-paper-saas | Create a clean paper-toned SaaS design system with warm neutrals, orange accent signals, rounded premium forms, and polished prod
+- web-design/paint-ink-on-scroll | Animate a transparent background drawing as it first enters the viewport. Use a subject-specific brush path, irregular bristles an
+- web-design/painted-product-showcase | Build interactive HTML product demos over expansive painted landscapes, with translucent neutral panels, sample data, and stateful
+- web-design/paper-cinder-transition | Change between pages, chapters or scenes with a paper-burn transition, a ragged ember line that sweeps across the frame, chars the
+- web-design/pointer-trail-emitter | Build a cursor trail whose spacing stays constant at any hand speed, by emitting motes per unit of distance travelled rather than 
+- web-design/pollen-pointer-trail | Emit a sparse, distance-spaced trail of airborne pollen from the pointer over a woodland scene, with depth drift, short lives and
+- web-design/product-proof-saas | Create or redesign SaaS and AI product landing pages where a real workflow, interface, or deterministic demo is the central proof.
+- web-design/project-scan-ui | Animate a laser-like optical scan from a Three.js subject into a glass UI, with a shared reveal edge, directional motion blur, tim
+- web-design/rain-on-controls | Make rain visibly hit buttons, pills and navigation, gather on curved edges and release as moving drops. Use for contact with UI g
+- web-design/refract-rain-glass | Build liquid glass buttons and panels over a moving scene with wet edges, chromatic refraction, press response and legible HTML la
+- web-design/relight-windblown-portraits | Create a portrait with Seedream 5.5, isolate a true transparent PNG, relight it on pointer movement and animate windblown strands 
+- web-design/render-depth-snow | Build small, windblown Three.js snow with optical depth, irregular translucent ice, bokeh and shutter trails. Use for snowfall tha
+- web-design/reveal-hover-effect | Build cursor-following spotlight reveals that expose a second aligned image through a soft radial mask. Use for hover-to-color, be
+- web-design/reveal-ink-on-hover | Build a local ink-proof reveal under the pointer on a painting or transparent cutout, with aligned artwork, soft brush edges, touc
+- web-design/scroll-mesh-survey | Scrub a narrow topology scan across a visible 3D object and its companion editorial figures. Use when a scroll gesture should dis
+- web-design/scroll-scrubbed-object-handoff | Choreograph a reversible scroll handoff between layered illustrations, transforming a held object into multiple moving pieces that
+- web-design/scroll-world-storytelling | Turn an article, case study, brand narrative, product journey, or long-form story into a cinematic scroll-driven landing page usi
+- web-design/shaders-cursor-ripples | Add cursor-following fluid WebGPU distortion over an existing image with the Shaders library's ImageTexture and CursorRipples comp
+- web-design/skeuomorphic-ui | Create skeuomorphic web UI surfaces with layered gradients, stacked inner and outer shadows, reflective gradient borders, micro te
+- web-design/solar-duotone-bold | Use Iconify Solar Duotone Bold icon style."
+- web-design/split-layout-technical | Create a technical split-screen design system with dual panels, fine frame lines, mono metadata, quiet editorial typography, and 
+- web-design/sylva-field-guide-layout | Lay out a botanical editorial UI with continuous vertical rules, sparse diagonal guides, large lightweight typography and aligned
+- web-design/tailwindcss | Use when designing/implementing UI with Tailwind CSS (layout, typography, responsive, theming, component patterns). Includes quick
+- web-design/tech-green-dark-mode-modern | Create a modern dark-mode technical design system with matte-black surfaces, emerald signal accents, mono system labeling, framed
+- web-design/technical-wireframe-info-layout | Create a monochrome technical wireframe design system with exploded 3D structure, connector annotations, sparse information label
+- web-design/thinking-orbs | Add accessible animated AI loading and agent-status indicators with the React thinking-orbs library. Use when a chat, copilot, voi
+- web-design/threejs | Use when building or debugging interactive 3D scenes on the web with Three.js (scene/camera/renderer, lights/materials, GLTF loadi
+- web-design/threejs-landscape | Build a live Three.js landscape that stays quiet behind a subject — a noise heightfield on a polar grid so resolution follows the 
+- web-design/threejs-towers | Generate architecture procedurally in Three.js and film it assembling — a small geometry vocabulary that builds pagodas, castles, 
+- web-design/threejs-weather | Put weather into a Three.js scene that reads as weather — rain anchored inside the frustum, a storm that is the rain leaned on rat
+- web-design/unicorn-studio | Use when embedding and customizing Unicorn Studio interactive animations on the web (embed, responsive sizing, performance, layeri
+- web-design/vantajs | Use when adding animated WebGL background effects with Vanta.js (setup, parameters, resizing, performance, integration in React/Ne
+- web-design/webgl-3d-object | Create a real 3D WebGL object with geometric mesh depth, physically based material, directional and ambient lighting, perspective 
+- web-design/webgl-landing-steering | Use when creating or refining WebGL-heavy landing pages and you need to steer toward a specific visual outcome (premium, technical
+- web-design/webgl-laser | Create a fixed full-screen WebGL laser background effect with a thin white-hot vertical core, restrained brand-colored halo, and s
