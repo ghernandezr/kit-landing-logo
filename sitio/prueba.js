@@ -1,26 +1,61 @@
-// La muestra del principio: una inicial dentro de una forma, repetida en cada uso. No sale nada del navegador.
+// La mesa de pruebas del logo, los videos, la cinta de piezas y los botones de copiar.
 const FORMAS = {
   circulo: '<circle cx="50" cy="50" r="48"/>',
   arco: '<path d="M4 98V48a46 46 0 0 1 92 0V98Z"/>',
   rombo: '<path d="M50 0 100 50 50 100 0 50Z"/>',
+  hoja: '<path d="M4 4H62A34 34 0 0 1 96 38V96H38A34 34 0 0 1 4 62Z"/>',
 };
-const nombre = document.getElementById('nombre');
-const prueba = document.getElementById('prueba');
+const nombre = document.getElementById('nombre'), prueba = document.getElementById('prueba');
+const sinMovimiento = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /** La letra se recorta de la forma con una máscara, para que valga sobre cualquier fondo. */
 function simbolo(forma, letra, id) {
   const hueco = document.createElement('div');
-  hueco.innerHTML = `<svg viewBox="0 0 100 100" aria-hidden="true"><mask id="m${id}"><rect width="100" height="100" fill="#fff"/><text x="50" y="${forma === 'arco' ? 60 : 53}" text-anchor="middle" dominant-baseline="middle" font-family="Instrument, sans-serif" font-weight="700" font-size="58" fill="#000"></text></mask><g fill="currentColor" mask="url(#m${id})">${FORMAS[forma]}</g></svg>`;
+  hueco.innerHTML = `<svg viewBox="0 0 100 100" aria-hidden="true"><mask id="m${id}"><rect width="100" height="100" fill="#fff"/><text x="50" y="${forma === 'arco' ? 60 : 53}" text-anchor="middle" dominant-baseline="middle" font-family="Mona, sans-serif" font-weight="800" font-size="56" fill="#000"></text></mask><g fill="currentColor" mask="url(#m${id})">${FORMAS[forma]}</g></svg>`;
   hueco.querySelector('text').textContent = letra;
   return hueco.firstElementChild;
 }
-
-function pintar() {
-  const marca = nombre.value.trim() || 'Tu marca';
-  const forma = new FormData(prueba).get('forma');
+function pintarMarca() {
+  const marca = nombre.value.trim() || 'Tu marca', datos = new FormData(prueba);
   const letra = [...marca][0].toLocaleUpperCase('es');
-  document.querySelectorAll('.simbolo').forEach((sitio, i) => sitio.replaceChildren(simbolo(forma, letra, i)));
+  document.querySelectorAll('.simbolo').forEach((sitio, i) => sitio.replaceChildren(simbolo(datos.get('forma'), letra, i)));
   document.querySelectorAll('.nombre').forEach(sitio => { sitio.textContent = marca; });
+  const usos = document.querySelector('.usos');
+  usos.style.setProperty('--marca', datos.get('color'));
+  usos.style.setProperty('--largo', Math.max(1, [...marca].length / 10)); // un nombre largo encoge para caber
+}
+
+/** Cada video se carga al acercarse y solo corre mientras se ve. */
+function cuidarVideos() {
+  if (sinMovimiento) return;
+  const vigia = new IntersectionObserver(entradas => {
+    for (const { target, isIntersecting } of entradas) {
+      if (!isIntersecting) { target.pause(); continue; }
+      if (!target.src) target.src = target.dataset.src;
+      target.play().catch(() => {}); // si el navegador no deja, se queda la primera imagen
+    }
+  }, { rootMargin: '30% 0px' });
+  document.querySelectorAll('video[data-src]').forEach(video => vigia.observe(video));
+}
+/** El primer video tiene versión vertical para el móvil. */
+function elegirVersion() {
+  const video = document.getElementById('final');
+  if (!matchMedia('(max-width: 860px)').matches) return;
+  video.poster = 'sitio/demo-veril-movil.jpg'; video.dataset.src = 'sitio/demo-veril-movil.mp4';
+}
+
+/** Las dos cintas de piezas se cruzan al ritmo de la página. */
+function moverCintas() {
+  const cintas = document.querySelector('.cintas');
+  if (sinMovimiento) return;
+  let pendiente = false;
+  const mover = () => {
+    pendiente = false;
+    const { top, height } = cintas.getBoundingClientRect();
+    if (top < innerHeight && top + height > 0) cintas.style.setProperty('--v', ((innerHeight - top) / (innerHeight + height)).toFixed(4));
+  };
+  addEventListener('scroll', () => { if (!pendiente) { pendiente = true; requestAnimationFrame(mover); } }, { passive: true });
+  mover();
 }
 
 async function copiar(boton) {
@@ -35,7 +70,7 @@ async function copiar(boton) {
   setTimeout(() => { boton.textContent = 'Copiar'; }, 2000);
 }
 
-prueba.addEventListener('input', pintar);
+prueba.addEventListener('input', pintarMarca);
 prueba.addEventListener('submit', evento => evento.preventDefault());
 document.querySelectorAll('[data-copiar]').forEach(boton => boton.addEventListener('click', () => copiar(boton)));
-pintar();
+elegirVersion(); pintarMarca(); cuidarVideos(); moverCintas();

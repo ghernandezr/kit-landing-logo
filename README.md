@@ -39,6 +39,6 @@ Claude necesita un navegador que pueda manejar, por ejemplo con Playwright.
 - El método parte de tres videos: [DesignCode](https://www.youtube.com/watch?v=towDbPfhJ64),
   [Satori Graphics](https://www.youtube.com/watch?v=Ad0hBv_VMO0) y [uxpeak](https://www.youtube.com/watch?v=2TlIg3VokY8).
   Ninguno participa en este kit ni lo respalda.
-- Fuentes Anybody, Saira, Truculenta e Instrument Sans: licencia OFL, incluida junto a cada una.
+- Fuentes Anybody, Saira, Truculenta y Mona Sans: licencia OFL, incluida junto a cada una.
 
 Lo demás, licencia MIT.
