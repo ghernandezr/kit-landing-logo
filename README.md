@@ -34,7 +34,7 @@ Claude necesita un navegador que pueda manejar, por ejemplo con Playwright.
 ## Créditos
 
 - Las piezas de `skills/landing-pages/piezas/` vienen de [MengTo/Skills](https://github.com/MengTo/Skills) (MIT,
-  © Meng To), con cambios pequeños: `SKILL.md` pasó a llamarse `pieza.md` y algunos demos se recortaron o empaquetaron.
+  © Meng To), con cambios pequeños: `SKILL.md` pasó a llamarse `pieza.md` y algunos demos se recortaron o empaquetaron, y se cerró el acceso a archivos en la vista previa de `html-demo`.
   Su licencia está en `LICENSE-MengTo.txt`. three.js es MIT.
 - El método parte de tres videos: [DesignCode](https://www.youtube.com/watch?v=towDbPfhJ64),
   [Satori Graphics](https://www.youtube.com/watch?v=Ad0hBv_VMO0) y [uxpeak](https://www.youtube.com/watch?v=2TlIg3VokY8).
