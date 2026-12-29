@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit de logo y landing page para Claude Code</title>
+<meta name="description" content="Dos skills gratis en español para Claude Code: una crea y prueba tu logo, la otra hace tu landing page.">
+<meta property="og:title" content="Kit de logo y landing page para Claude Code">
+<meta property="og:description" content="Dos skills gratis en español. Con plantilla, piezas, pruebas y una demo completa.">
+<meta property="og:image" content="https://ghernandezr.github.io/kit-landing-logo/sitio/compartir.jpg">
+<meta property="og:url" content="https://ghernandezr.github.io/kit-landing-logo/">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M8 8H92V92H8Z' fill='%23C2005F'/%3E%3Ccircle cx='50' cy='50' r='22' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="sitio/estilo.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="sitio/movimiento.js" defer></script>
+<script src="sitio/prueba.js" defer></script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="barra">
+  <a class="marca" href="#contenido">Kit de logo y landing</a>
+  <nav><a href="demo/">Demo</a><a href="https://github.com/ghernandezr/kit-landing-logo">GitHub</a><a class="boton" href="#instalar">Instalar</a></nav>
+</header>
+<main id="contenido">
+<section class="heroe">
+  <div>
+    <h1 data-palabras>Tu logo y tu página, pidiéndoselos a Claude</h1>
+    <p class="entrada" data-entra>Dos skills gratis, en español, para Claude Code. Una dibuja el logo y lo prueba donde se va a ver. La otra hace la página entera.</p>
+    <a class="boton" href="#instalar" data-entra>Instalar gratis</a>
+  </div>
+  <div class="pliego">
+    <form id="prueba">
+      <label for="nombre">Escribe tu marca y mira dónde tiene que funcionar</label>
+      <input id="nombre" maxlength="18" value="Tu marca" autocomplete="off" spellcheck="false">
+      <fieldset><legend class="oculto">Forma del símbolo</legend>
+        <label><input type="radio" name="forma" value="circulo" checked><span>Círculo</span></label>
+        <label><input type="radio" name="forma" value="arco"><span>Arco</span></label>
+        <label><input type="radio" name="forma" value="rombo"><span>Rombo</span></label></fieldset>
+    </form>
+    <div class="usos">
+      <figure class="uso perfil"><div><span class="simbolo"></span></div><figcaption>Perfil</figcaption></figure>
+      <figure class="uso oscuro"><div><span class="simbolo"></span><b class="nombre">Tu marca</b></div><figcaption>Fondo oscuro</figcaption></figure>
+      <figure class="uso pestana"><div><p><span class="simbolo"></span><span class="nombre">Tu marca</span></p></div><figcaption>Pestaña, 16 px</figcaption></figure>
+      <figure class="uso camiseta"><div><svg viewBox="40 0 180 160" aria-hidden="true"><path d="M70 20 L105 8 Q130 30 155 8 L190 20 L236 62 L206 92 L190 78 L190 214 L70 214 L70 78 L54 92 L24 62 Z" fill="#C2005F"/></svg><span class="simbolo"></span></div><figcaption>Camiseta</figcaption></figure>
+    </div>
+    <p class="nota">Esto es solo una muestra con tu inicial. La skill dibuja el logo de verdad y lo pasa por 13 pruebas como estas.</p>
+  </div>
+</section>
+
+<section class="demo">
+  <div class="cabeza"><h2 data-palabras>Lo probamos con una cafetería inventada</h2>
+    <p>La Ronda no existe. Sirvió para recorrer el camino completo: tres ideas de logo, una elegida, y la página.</p></div>
+  <ol class="ideas">
+    <li data-entra><p><img src="sitio/conceptos/giro.svg" alt="Seis tacitas en círculo con sus asas" width="96" height="96"><img src="sitio/conceptos/giro.svg" alt="" width="16" height="16"></p><h3>Descartada</h3><p>Seis tacitas en ronda. En pequeño parece un engranaje.</p></li>
+    <li data-entra><p><img src="sitio/conceptos/corro.svg" alt="Seis aros en círculo" width="96" height="96"><img src="sitio/conceptos/corro.svg" alt="" width="16" height="16"></p><h3>Descartada</h3><p>Seis tazas sin asa. A 16 px los huecos se cierran.</p></li>
+    <li data-entra class="elegida"><p><img src="sitio/conceptos/taza.svg" alt="Una taza vista desde arriba" width="96" height="96"><img src="sitio/conceptos/taza.svg" alt="" width="16" height="16"></p><h3>Elegida</h3><p>Una taza desde arriba. Se reconoce en pequeño y hace de «o» en el nombre.</p></li>
+  </ol>
+  <a class="captura" href="demo/"><img src="sitio/la-ronda.jpg" alt="Portada de La Ronda: una mesa roja vista desde arriba con tacitas de café" width="1440" height="900" loading="lazy"><span class="boton">Abrir la demo</span></a>
+</section>
+
+<section class="dos">
+  <article><h2 data-palabras>crear-logo</h2>
+    <p>«Hazme un logo para mi panadería.»</p>
+    <ul><li>Pregunta dónde se va a ver antes de dibujar.</li><li>Propone tres ideas distintas, cada una en una frase.</li><li>Dibuja en SVG, con las letras convertidas a trazos.</li><li>Lo compara con los logos de tu sector.</li><li>Entrega 15 archivos: color, negro, blanco, perfil e icono web.</li></ul></article>
+  <article><h2 data-palabras>landing-pages</h2>
+    <p>«Hazme una página para mis clases de guitarra.»</p>
+    <ul><li>Busca la única cosa que debe hacer quien entra.</li><li>Te enseña varias portadas antes de construir.</li><li>Parte de una plantilla ya probada en móvil y sin JavaScript.</li><li>No inventa reseñas, cifras ni clientes.</li><li>Revisa contraste, teclado, peso y móvil antes de entregar.</li></ul></article>
+</section>
+
+<section class="piezas">
+  <div class="cabeza"><h2 data-palabras>24 piezas para elegir</h2>
+    <p>Efectos y guías de <a href="https://github.com/MengTo/Skills">Meng To</a>, con licencia MIT. Mira la galería y pide el que te guste por su nombre.</p></div>
+  <div class="muestras">
+    <a href="skills/landing-pages/piezas/interactive-topography/demo/"><img src="skills/landing-pages/piezas/interactive-topography/demo/preview.jpg" alt="" loading="lazy"><span>Mapa de contornos</span></a>
+    <a href="skills/landing-pages/piezas/hover-particle-dissolve/demo/"><img src="skills/landing-pages/piezas/hover-particle-dissolve/demo/preview.jpg" alt="" loading="lazy"><span>Se deshace en partículas</span></a>
+    <a href="skills/landing-pages/piezas/3d-survey-scan/demo/"><img src="skills/landing-pages/piezas/3d-survey-scan/demo/preview.jpg" alt="" loading="lazy"><span>Escaneo 3D</span></a>
+    <a href="skills/landing-pages/piezas/scroll-scrubbed-word-reveal/demo/"><img src="skills/landing-pages/piezas/scroll-scrubbed-word-reveal/demo/preview.jpg" alt="" loading="lazy"><span>Texto que se enciende</span></a>
+  </div>
+  <a class="enlace" href="skills/landing-pages/piezas/galeria.html">Ver la galería completa</a>
+</section>
+
+<section class="instalar" id="instalar">
+  <h2 data-palabras>Dos líneas y listo</h2>
+  <p>Escríbelas dentro de <a href="https://code.claude.com/docs">Claude Code</a>, de una en una.</p>
+  <div class="orden"><code>/plugin marketplace add ghernandezr/kit-landing-logo</code><button type="button" data-copiar>Copiar</button></div>
+  <div class="orden"><code>/plugin install kit-landing-logo@kit-landing-logo</code><button type="button" data-copiar>Copiar</button></div>
+  <p>Luego pide lo que necesitas con tus palabras. ¿Prefieres hacerlo a mano? Copia las carpetas de <a href="https://github.com/ghernandezr/kit-landing-logo/tree/main/skills">skills</a> a <code>~/.claude/skills</code>.</p>
+  <div class="dudas">
+    <details><summary>¿Cuesta algo?</summary><p>El kit es gratis y de código abierto. Necesitas tener acceso a Claude Code, que va aparte.</p></details>
+    <details><summary>¿Hay que instalar algo más?</summary><p>Para el logo, <a href="https://docs.astral.sh/uv/">uv</a>, que ejecuta sus herramientas. Para que Claude mire las páginas, un navegador que pueda manejar, por ejemplo con Playwright.</p></details>
+    <details><summary>¿Hace fotos o mascotas?</summary><p>No. Dibuja bien letras, monogramas y formas geométricas. Para fotos e ilustraciones te da los prompts y tú eliges la herramienta.</p></details>
+    <details><summary>¿El logo queda registrado?</summary><p>No, y tampoco garantiza que esté libre. Para un negocio serio, haz una búsqueda de marcas o consulta a un abogado.</p></details>
+  </div>
+</section>
+</main>
+<footer><p>Licencia MIT. Piezas de Meng To; método inspirado en videos de DesignCode, Satori Graphics y uxpeak, que no participan en el kit ni lo respaldan. Proyecto independiente, sin relación con Anthropic.</p><a href="https://github.com/ghernandezr/kit-landing-logo#créditos">Todos los créditos</a></footer>
+</body>
+</html>
