@@ -26,7 +26,7 @@
    project's own dev server:
    npx vite --config scratch/vite.preview.mjs  (cacheDir: 'scratch/cache') */
 import { realpathSync, statSync } from 'node:fs';
-import { extname, isAbsolute, relative } from 'node:path';
+import { extname, isAbsolute, relative, resolve } from 'node:path';
 
 const ENTRY_TYPES = ['.jsx', '.tsx', '.js', '.ts'];
 
@@ -35,11 +35,18 @@ function isInside(folder, file) {
   return path !== '' && !path.startsWith('..') && !isAbsolute(path);
 }
 
-/** The real path of an entry inside an allowed folder, or null. */
+/**
+ * The real path of an entry inside an allowed folder, or null.
+ * The text is checked before touching the disk: on Windows, just looking up a
+ * network path (\\host\share) sends the user's credentials to that host.
+ */
 function resolveEntry(entry, folders) {
+  if (/^[\\/]{2}/.test(entry) || !isAbsolute(entry) || !ENTRY_TYPES.includes(extname(entry))) return null;
+  if (!folders.some(folder => isInside(resolve(folder), resolve(entry)))) return null;
   try {
+    // Again on the real path, so a symlink cannot lead outside.
     const file = realpathSync(entry);
-    if (!isAbsolute(entry) || !statSync(file).isFile() || !ENTRY_TYPES.includes(extname(file))) return null;
+    if (!statSync(file).isFile() || !ENTRY_TYPES.includes(extname(file))) return null;
     return folders.some(folder => isInside(realpathSync(folder), file)) ? file : null;
   } catch {
     return null;
