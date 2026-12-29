@@ -41,11 +41,13 @@ figure { margin: 0; } figcaption { margin-top: 5px; font-size: .95rem; color: va
 html:not(.js) .pliego { display: none; }
 .nota { font-size: .98rem; line-height: 1.45; color: var(--suave); }
 
+.demos { padding: 0 var(--margen) var(--aire); } .acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; }
+.cartel { list-style: none; padding: 0; margin-top: clamp(36px, 6vh, 64px); display: grid; grid-template-columns: 1fr 1fr; gap: clamp(36px, 5vw, 64px) clamp(16px, 2.4vw, 34px); } .cartel li:first-child { grid-column: 1 / -1; }
+.cartel a { display: block; text-decoration: none; } .cartel img { width: 100%; margin-bottom: 18px; } .cartel h3 { font-size: clamp(1.4rem, 2.1vw, 2rem); font-stretch: 88%; letter-spacing: -.015em; } .cartel p { color: var(--suave); } .cartel a:hover h3 { text-decoration: underline; text-underline-offset: 5px; }
 .demo, .piezas { padding: var(--aire) var(--margen); } .demo { background: var(--papel); }
 .cabeza { display: grid; grid-template-columns: 1.3fr 1fr; gap: 24px clamp(32px, 6vw, 110px); align-items: end; }
-.ideas { list-style: none; padding: 0; margin: clamp(40px, 7vh, 76px) 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(24px, 4vw, 64px); }
+.ideas { list-style: none; padding: 0; margin: clamp(40px, 7vh, 76px) 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(24px, 4vw, 64px); }
 .ideas p:first-child { display: flex; align-items: flex-end; gap: 22px; margin-bottom: 20px; } .ideas h3 { color: var(--suave); } .elegida h3 { color: var(--acento); }
-.captura { position: relative; display: block; } .captura img { width: 100%; } .captura .boton { position: absolute; left: 50%; bottom: clamp(14px, 3vw, 40px); translate: -50%; }
 .dos { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 8vw, 140px); padding: var(--aire) var(--margen) 0; }
 .dos article > p { margin: 1.2rem 0 1.6rem; font-size: 1.25rem; color: var(--acento); } .dos ul { list-style: none; padding: 0; } .dos li { padding: 13px 0; border-top: 1px solid var(--linea); }
 .muestras { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: clamp(36px, 6vh, 64px) 0 26px; }
@@ -69,5 +71,5 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media (max-width: 900px) {
   .heroe, .cabeza, .dos { grid-template-columns: 1fr; } .heroe { min-height: 0; } .pliego { margin: 0 4px; } .pliego::before { display: none; }
-  .ideas { grid-template-columns: 1fr; } .muestras { grid-template-columns: 1fr 1fr; } .barra nav a:not(.boton) { display: none; }
+  .ideas, .cartel { grid-template-columns: 1fr; } .muestras { grid-template-columns: 1fr 1fr; } .barra nav a:not(.boton) { display: none; }
 }
