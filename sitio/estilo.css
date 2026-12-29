@@ -1,7 +1,7 @@
 @font-face { font-family: Mona; src: url(mona.woff2) format('woff2'); font-weight: 200 900; font-stretch: 75% 125%; font-display: swap; }
 :root {
   --rosa: #C8005F; --tinta: #1A0A13; --papel: #FFFFFF; --niebla: #F3E9EE; --suave: #66525C;
-  --margen: clamp(20px, 5vw, 88px); --aire: clamp(96px, 16vh, 200px); --curva: cubic-bezier(.16, 1, .3, 1); --paso: 55ms;
+  --margen: max(clamp(20px, 5vw, 88px), (100vw - 1760px) / 2); --aire: clamp(96px, 16vh, 200px); --curva: cubic-bezier(.16, 1, .3, 1); --paso: 55ms;
 }
 * { box-sizing: border-box; margin: 0; }
 html { scroll-behavior: smooth; background: var(--papel); }
@@ -19,7 +19,7 @@ code { font: 500 .95em/1.5 ui-monospace, Consolas, monospace; }
 .montaje { position: relative; background: var(--rosa); color: #fff; } .montaje :focus-visible { outline-color: #fff; }
 .montaje .boton { border-color: #fff; background: #fff; color: var(--rosa); } .montaje .boton:hover, .montaje .hueco { background: transparent; color: #fff; } .montaje .hueco:hover { background: #fff; color: var(--rosa); }
 .fondo { position: absolute; inset: 0; } .escenario { position: sticky; top: 0; height: 100svh; overflow: clip; }
-.escenario > * { position: absolute; inset: 0; width: 100%; height: 100%; } #final { object-fit: cover; }
+.escenario > * { position: absolute; inset: 0; width: 100%; height: 100%; } .escenario #final { left: 50%; width: min(100%, 210svh); translate: -50%; object-fit: cover; }
 #laminas { background: var(--rosa); }
 .laminas-css { overflow: clip; } .laminas-css div { position: absolute; left: 50%; top: 50%; width: 240px; height: 150px; margin: -75px -120px; background: var(--rosa); will-change: transform; } .laminas-css i { position: absolute; inset: 0; }
 .barra { position: absolute; inset: 0 0 auto; z-index: 3; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 18px var(--margen); }
@@ -27,6 +27,7 @@ code { font: 500 .95em/1.5 ui-monospace, Consolas, monospace; }
 .portada { position: relative; z-index: 2; display: flex; flex-direction: column; justify-content: flex-end; min-height: 100svh; padding: 110px var(--margen) clamp(36px, 7vh, 76px); pointer-events: none; } .portada a { pointer-events: auto; }
 h1 span { display: block; } h1 { font-size: clamp(2.9rem, 7.2vw, 8.6rem); font-weight: 800; line-height: .92; letter-spacing: -.06em; }
 .portada > p { max-width: 40ch; margin-top: 1.6rem; font-size: clamp(1.15rem, 1.5vw, 1.45rem); line-height: 1.42; font-weight: 500; }
+.calma { max-width: none !important; font-size: 1.05rem !important; } .animar { min-height: 44px; padding: 0 4px; border: 0; background: none; color: inherit; font: inherit; font-weight: 720; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; pointer-events: auto; }
 .acciones { display: flex; flex-wrap: wrap; gap: 12px; }
 .frase { position: relative; z-index: 2; display: flex; align-items: center; min-height: 100svh; max-width: none; padding: 0 var(--margen); pointer-events: none; }
 .frase span { padding: .1em .22em .16em; background: #fff; color: var(--rosa); font-size: clamp(2.5rem, 6vw, 6.4rem); font-weight: 780; line-height: 1; letter-spacing: -.045em; text-wrap: balance; }
@@ -39,7 +40,8 @@ h1 span { display: block; } h1 { font-size: clamp(2.9rem, 7.2vw, 8.6rem); font-w
 
 .ficha { display: grid; grid-template-columns: 1.2fr 1fr auto; align-items: center; gap: 20px clamp(24px, 4vw, 70px); padding: clamp(30px, 5vh, 56px) var(--margen) clamp(64px, 11vh, 130px); }
 .ficha h2 { font-size: clamp(2.3rem, 4.6vw, 4.8rem); } .ficha p { font-size: 1.2rem; line-height: 1.45; }
-.pantalla { display: block; overflow: clip; } .pantalla video { width: 100%; aspect-ratio: 1280/764; max-height: 100svh; object-fit: cover; }
+.pantalla { display: block; overflow: clip; } .pantalla video { width: 100%; aspect-ratio: 1280/764; object-fit: cover; }
+@media (min-aspect-ratio: 21/10) { .pantalla { width: min(100% - 2 * var(--margen), 162svh); margin: 0 auto; } }
 
 .logo { padding: var(--aire) var(--margen); background: var(--niebla); } .logo > h2 { max-width: 12ch; }
 #prueba { display: grid; grid-template-columns: 1.1fr 1fr; gap: 28px clamp(28px, 5vw, 90px); align-items: end; margin: clamp(40px, 7vh, 80px) 0 26px; } #prueba > label { grid-column: 1 / -1; margin-bottom: -26px; font-weight: 680; }
@@ -72,11 +74,11 @@ fieldset span { display: flex; align-items: center; min-height: 48px; padding: 0
 details { border-top: 2px solid #fff; } details:last-child { border-bottom: 2px solid #fff; } summary { min-height: 62px; padding: 17px 0; cursor: pointer; font-size: 1.2rem; font-weight: 660; } details p { padding-bottom: 22px; }
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 48px; padding: 36px var(--margen) 52px; color: var(--suave); } footer p { max-width: 78ch; }
 
-@media (prefers-reduced-motion: no-preference) {
-  .js [data-entra], .js [data-palabras]:not(.lista) { opacity: 0; } .js [data-entra] { translate: 0 24px; transition: opacity .6s var(--curva), translate .6s var(--curva); } .js [data-entra].dentro { opacity: 1; translate: none; }
+html:not(.quieto) {
+  &.js [data-entra], &.js [data-palabras]:not(.lista) { opacity: 0; } &.js [data-entra] { translate: 0 24px; transition: opacity .6s var(--curva), translate .6s var(--curva); } &.js [data-entra].dentro { opacity: 1; translate: none; }
   .palabra { display: inline-block; opacity: 0; translate: 0 .35em; transition: opacity .6s var(--curva), translate .6s var(--curva); transition-delay: calc(var(--i) * var(--paso)); } .dentro .palabra { opacity: 1; translate: none; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+html.quieto { scroll-behavior: auto; }
 @media (max-width: 900px) {
   .ficha, #prueba, .charla, .cabeza, .instalar, .caso { grid-template-columns: 1fr; } .ficha .boton { justify-self: start; } .pasos, .dudas, .instalar h2, .cabeza h2 { grid-column: 1; grid-row: auto; } .fijo { position: static; }
   .usos { grid-template-columns: repeat(2, minmax(0, 1fr)); } .charla li { max-width: 92%; padding: 18px 22px; } .barra nav a:not(:last-child) { display: none; }

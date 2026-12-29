@@ -4,6 +4,7 @@
   const sinEscena = () => document.documentElement.classList.add('sin-3d'); // portada fija
   const TOTAL = 24, ATLAS = { columnas: 6, filas: 4 }, DISTANCIA = 10, FOV = 40;
   const HOJA = { ancho: 2.35, alto: 1.47 };
+  const PROPORCION_MAX = 2.1; // en pantallas ultraanchas la página se forma centrada (igual que #final en el CSS)
   const ALTO = 2 * DISTANCIA * Math.tan(FOV * Math.PI / 360);
   const lienzo = document.getElementById('laminas'), seccion = document.querySelector('.montaje'), video = document.getElementById('final');
   const puntero = { x: 0, y: 0, sx: 0, sy: 0 };
@@ -51,7 +52,7 @@
   function flotar(i) {
     const u = (i / TOTAL + vuelo * .014) % 1, a = u * Math.PI * 4.6 + vuelo * .05, movil = esMovil();
     const radio = movil ? 1.5 : 2.75, ancho = ALTO * vista.w / vista.h;
-    eje.position.set(movil ? 0 : ancho * .285, movil ? 1.75 : .2, movil ? -1.5 : -.8);
+    eje.position.set(movil ? 0 : Math.min(ancho * .285, ALTO * .62), movil ? 1.75 : .2, movil ? -1.5 : -.8);
     eje.rotation.set(.16 + puntero.sy * .1, puntero.sx * .22, movil ? 1.2 : .3);
     eje.scale.setScalar(movil ? .7 : 1);
     punto.position.set(Math.sin(a) * radio, (u - .5) * 13.5, Math.cos(a) * radio);
@@ -64,9 +65,10 @@
   function colocar(lamina, i) {
     const { malla, uniforms, hueco, turno } = lamina, { columnas, filas } = rejilla, ancho = ALTO * vista.w / vista.h;
     const t = tramo(avance, .06 + turno * .34, .44 + turno * .34), fin = tramo(avance, .74 + turno * .06, .9 + turno * .04);
+    const hoja = Math.min(ancho, ALTO * PROPORCION_MAX);
     flotar(i).matrixWorld.decompose(donde, giro, talla);
-    const col = hueco % columnas, fila = Math.floor(hueco / columnas), w = ancho / columnas, h = ALTO / filas, junta = .93 + .072 * fin;
-    donde.lerp(new THREE.Vector3((col + .5) * w - ancho / 2, ALTO / 2 - (fila + .5) * h, 0), t);
+    const col = hueco % columnas, fila = Math.floor(hueco / columnas), w = hoja / columnas, h = ALTO / filas, junta = .93 + .072 * fin;
+    donde.lerp(new THREE.Vector3((col + .5) * w - hoja / 2, ALTO / 2 - (fila + .5) * h, 0), t);
     donde.z += Math.sin(t * Math.PI) * 1.7 * (1 - turno * .5);
     malla.position.copy(donde);
     malla.quaternion.copy(giro).slerp(recto, t);
@@ -76,7 +78,7 @@
 
   /** Reparte la imagen final entre los huecos, recortada igual que `object-fit: cover`. */
   function repartir(imagen) {
-    const proporcion = (vista.w / vista.h) / (imagen.width / imagen.height), { columnas, filas } = rejilla;
+    const proporcion = Math.min(PROPORCION_MAX, vista.w / vista.h) / (imagen.width / imagen.height), { columnas, filas } = rejilla;
     const w = Math.min(1, proporcion), h = Math.min(1, 1 / proporcion);
     for (const { uniforms, hueco } of laminas) {
       const col = hueco % columnas, fila = Math.floor(hueco / columnas);

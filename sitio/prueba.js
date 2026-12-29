@@ -6,7 +6,7 @@ const FORMAS = {
   hoja: '<path d="M4 4H62A34 34 0 0 1 96 38V96H38A34 34 0 0 1 4 62Z"/>',
 };
 const nombre = document.getElementById('nombre'), prueba = document.getElementById('prueba');
-const sinMovimiento = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const sinMovimiento = Animar.quieto;
 
 /** La letra se recorta de la forma con una máscara, para que valga sobre cualquier fondo. */
 function simbolo(forma, letra, id) {
@@ -37,13 +37,27 @@ function cuidarVideos() {
   }, { rootMargin: '30% 0px' });
   document.querySelectorAll('video[data-src]').forEach(video => vigia.observe(video));
 }
-/** El primer video tiene versión vertical para el móvil. */
+/** El primer video tiene versión vertical para el móvil y otra para pantallas anchas. */
 function elegirVersion() {
   const video = document.getElementById('final');
-  if (!matchMedia('(max-width: 860px)').matches) return;
-  video.poster = 'sitio/demo-veril-movil.jpg'; video.dataset.src = 'sitio/demo-veril-movil.mp4';
+  const version = matchMedia('(max-width: 860px)').matches ? 'movil' : matchMedia('(min-aspect-ratio: 18/10)').matches ? 'ancho' : '';
+  if (!version) return;
+  video.poster = `sitio/demo-veril-${version}.jpg`; video.dataset.src = `sitio/demo-veril-${version}.mp4`;
 }
 
+/** En pantallas muy anchas las piezas se repiten para que la cinta no se acabe antes del borde. */
+function alargarCintas() {
+  for (const cinta of document.querySelectorAll('.cintas ul')) {
+    const piezas = [...cinta.children], vueltas = Math.ceil(innerWidth * 1.5 / cinta.scrollWidth);
+    for (let i = 1; i < vueltas; i++) {
+      cinta.append(...piezas.map(pieza => {
+        const copia = pieza.cloneNode(true);
+        copia.setAttribute('aria-hidden', 'true'); copia.querySelector('a').tabIndex = -1;
+        return copia;
+      }));
+    }
+  }
+}
 /** Las dos cintas de piezas se cruzan al ritmo de la página. */
 function moverCintas() {
   const cintas = document.querySelector('.cintas');
@@ -73,4 +87,4 @@ async function copiar(boton) {
 prueba.addEventListener('input', pintarMarca);
 prueba.addEventListener('submit', evento => evento.preventDefault());
 document.querySelectorAll('[data-copiar]').forEach(boton => boton.addEventListener('click', () => copiar(boton)));
-elegirVersion(); pintarMarca(); cuidarVideos(); moverCintas();
+elegirVersion(); pintarMarca(); cuidarVideos(); alargarCintas(); moverCintas();

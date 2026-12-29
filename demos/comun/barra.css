@@ -7,3 +7,6 @@
 .demo-barra svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .demo-barra p { margin: 0; color: #C9CEC8; }
 @media (max-width: 760px) { .demo-barra p { display: none; } }
+.demo-barra .animar { min-height: 34px; padding: 0 14px; border: 2px solid #fff; border-radius: 17px; background: none; color: #fff; font: 600 .9rem/1.1 system-ui, sans-serif; cursor: pointer; }
+.demo-barra .animar:hover { background: #fff; color: #14160F; } .demo-barra .animar:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+@media (max-width: 480px) { .demo-barra { gap: 8px; font-size: .86rem; } .demo-barra .animar { padding: 0 9px; font-size: .8rem; } }

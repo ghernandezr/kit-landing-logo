@@ -1,5 +1,5 @@
 // Tres cosas: titulares palabra por palabra, piezas que entran al verse, y luz en los bordes.
-const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const quieto = Animar.quieto;
 
 /** Parte un titular en palabras. Solo texto simple: con enlaces o énfasis dentro, se deja entero. */
 function partirEnPalabras(titular) {

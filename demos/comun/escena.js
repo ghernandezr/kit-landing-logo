@@ -1,6 +1,6 @@
 // Lo que comparten las escenas 3D: arrancar three.js, medir, y no gastar batería cuando no se ven.
 const Escena = (() => {
-  const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const { quieto } = Animar;
   const PIXELES_MAX = 1.75;
   if (window.THREE) THREE.ColorManagement.legacyMode = false; // colores en sRGB, como en el CSS
 

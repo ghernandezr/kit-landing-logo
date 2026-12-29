@@ -58,14 +58,14 @@ fieldset input:checked + span { background: var(--texto); color: #fff; } fieldse
 .ticket .boton { width: 100%; margin: 20px 0 14px; } .nota { color: var(--suave); }
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 40px; padding: 34px var(--margen) 48px; background: var(--texto); color: #F2F5F1; }
 
-@media (prefers-reduced-motion: no-preference) {
-  .js [data-entra], .js [data-palabras]:not(.lista) { opacity: 0; }
-  .js [data-entra] { translate: 0 20px; transition: opacity .7s var(--curva), translate .7s var(--curva); transition-delay: calc(var(--i, 0) * var(--paso)); }
-  .js [data-entra].dentro { opacity: 1; translate: none; }
+html:not(.quieto) {
+  &.js [data-entra], &.js [data-palabras]:not(.lista) { opacity: 0; }
+  &.js [data-entra] { translate: 0 20px; transition: opacity .7s var(--curva), translate .7s var(--curva); transition-delay: calc(var(--i, 0) * var(--paso)); }
+  &.js [data-entra].dentro { opacity: 1; translate: none; }
   .palabra { display: inline-block; opacity: 0; translate: 0 .35em; filter: blur(8px); transition: opacity .6s var(--curva), translate .6s var(--curva), filter .6s var(--curva); transition-delay: calc(var(--i) * var(--paso)); }
   .dentro .palabra { opacity: 1; translate: none; filter: none; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+html.quieto { scroll-behavior: auto; } .quieto * { transition: none !important; }
 @media (max-width: 860px) {
   .heroe { grid-template-columns: 1fr; min-height: 0; padding: 24px var(--margen) 0; }
   .mesa { width: 112%; margin: 12px -6% -22%; }
