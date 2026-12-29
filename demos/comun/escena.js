@@ -15,13 +15,20 @@ const Escena = (() => {
     }
   }
 
+  /** Las demos dicen por qué se ven más sencillas, para que no parezcan rotas. */
+  function avisar() {
+    const aviso = document.querySelector('.demo-barra p');
+    if (aviso) aviso.textContent = 'Negocio inventado. Tu navegador tiene el 3D apagado: ves la versión sencilla';
+    return null;
+  }
+
   /**
    * Monta una escena sobre un lienzo. `pintar(t, dt)` corre en cada cuadro y `medir(w, h)` al cambiar de tamaño.
-   * Devuelve null si el navegador no tiene WebGL.
+   * Sin WebGL dibuja con `repuesto(lienzo)`, si se lo dan; si no, devuelve null.
    */
-  function crear(lienzo, { fov = 40, transparente = true, pintar, medir = () => {} }) {
-    const renderer = window.THREE && crearRenderer(lienzo, transparente);
-    if (!renderer) return null;
+  function crear(lienzo, { fov = 40, transparente = true, pintar, medir = () => {}, repuesto }) {
+    const renderer = window.THREE && (crearRenderer(lienzo, transparente) || repuesto?.(lienzo));
+    if (!renderer) return avisar();
     const scene = new THREE.Scene();
     const camera = new THREE.PerspectiveCamera(fov, 1, .1, 200);
     let visible = true, pendiente = 0, antes = 0, tiempo = 0;

@@ -94,7 +94,7 @@
   function pintar(t, dt) {
     const meta = leerAvance();
     avance = Math.abs(meta - avance) < .0005 ? meta : acercar(avance, meta, 9, dt);
-    vuelo += dt * (1 - tramo(avance, 0, .06));       // al empezar a encajar, la espiral se para
+    if (escena.renderer.capabilities) vuelo += dt * (1 - tramo(avance, 0, .06)); // se para al encajar; sin WebGL no gira sola, iría a tirones
     puntero.sx = acercar(puntero.sx, puntero.x, 4, dt); puntero.sy = acercar(puntero.sy, puntero.y, 4, dt);
     eje.updateMatrixWorld();
     laminas.forEach(colocar);
@@ -108,11 +108,11 @@
 
   async function empezar() {
     if (quieto) return sinEscena();
-    escena = Escena.crear(lienzo, { fov: FOV, pintar, medir });
+    escena = Escena.crear(lienzo, { fov: FOV, pintar, medir, repuesto: LaminasCSS.crear });
     if (!escena) return sinEscena();
     try {
       const [atlas, pagina] = await Promise.all([cargar('sitio/piezas.jpg'), cargar(video.poster)]);
-      atlas.anisotropy = escena.renderer.capabilities.getMaxAnisotropy();
+      atlas.anisotropy = escena.renderer.capabilities?.getMaxAnisotropy() ?? 1;
       laminas = crearLaminas(atlas, pagina);
     } catch { return sinEscena(); } // sin imágenes, o abierta con doble clic
     eje.add(punto);
