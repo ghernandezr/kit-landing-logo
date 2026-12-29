@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veril, escuela de apnea (demostración)</title>
+<meta name="description" content="Demostración con un negocio inventado: una escuela de apnea en la que desciendes 30 metros al bajar por la página.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B5F7D">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%230B5F7D' d='M0 0h100v100H0z'/%3E%3Cpath fill='%23FF7A1A' d='M44 0h12v100H44z'/%3E%3Cpath fill='%23fff' d='M36 42h28v18H36z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../comun/barra.css">
+<link rel="stylesheet" href="estilo.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../../skills/landing-pages/piezas/_three/three.min.js" defer></script>
+<script src="../comun/escena.js" defer></script>
+<script src="agua.js" defer></script>
+<script src="fauna.js" defer></script>
+<script src="veril.js" defer></script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<nav class="demo-barra" aria-label="Demos"><a href="../../#demos"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M17 10H4M9 4.5 3.5 10 9 15.5"/></svg>Volver al kit</a><p>Demostración: este negocio es inventado</p><a href="../candil/">Siguiente demo</a></nav>
+<canvas id="mar" aria-hidden="true"></canvas>
+<header class="barra"><a class="marca" href="#contenido">Veril</a><a class="boton" href="#reserva">Reservar plaza</a></header>
+
+<aside class="medidor" aria-hidden="true">
+  <p class="metros"><b id="metros">0</b><span>m</span></p>
+  <div class="aire">
+    <svg viewBox="0 0 120 110"><path class="hueco" d="M53 12v34C53 56 44 58 43 68v24c0 9-8 13-17 11-14-3-19-13-18-30 1-22 13-46 25-52 9-4 14 1 14 9M67 12v34c0 10 9 12 10 22v24c0 9 8 13 17 11 14-3 19-13 18-30-1-22-13-46-25-52-9-4-14 1-14 9"/><g id="pulmones"><path d="M44 26C32 24 14 50 13 74c0 14 5 22 14 24 7 1 11-2 11-9V67c1-9 9-12 9-20V32c0-4-1-6-3-6ZM76 26c12-2 30 24 31 48 0 14-5 22-14 24-7 1-11-2-11-9V67c-1-9-9-12-9-20V32c0-4 1-6 3-6Z"/></g></svg>
+    <p>El aire de tus pulmones ocupa el <b id="aire">100</b> %</p>
+  </div>
+</aside>
+
+<main id="contenido">
+<section class="parada" style="--m:0"><div>
+  <h1>Baja con una sola respiración</h1>
+  <p class="grande">Veril es una escuela de apnea. Desliza y desciende por el cabo hasta los 30 metros.</p>
+  <a class="boton" href="#reserva">Reservar plaza</a>
+</div></section>
+<section class="parada" style="--m:5"><div>
+  <h2>Aquí se apaga el rojo</h2>
+  <p>El agua se queda primero con los colores cálidos. A cinco metros, un traje rojo ya se ve apagado.</p>
+  <p class="curso"><b>Bautizo de apnea</b><span>Una mañana, hasta 5 m</span><strong>$90</strong></p>
+</div></section>
+<section class="parada" style="--m:10"><div>
+  <h2>La mitad del aire</h2>
+  <p>A diez metros la presión es el doble que arriba, y tus pulmones se encogen a la mitad. Al subir vuelven a su sitio. Aquí aprendes a compensar los oídos sin prisa.</p>
+  <p class="curso"><b>Nivel 1</b><span>Dos días, hasta 12 m</span><strong>$260</strong></p>
+</div></section>
+<section class="parada" style="--m:20"><div>
+  <h2>El mar te lleva</h2>
+  <p>Con menos aire dentro, dejas de flotar. Paras las aletas, sueltas los hombros y caes en silencio. Se llama caída libre.</p>
+  <p class="curso"><b>Nivel 2</b><span>Tres días, hasta 20 m</span><strong>$380</strong></p>
+</div></section>
+<section class="parada fondo" style="--m:30" id="reserva"><div>
+  <h2>Y arriba te espera alguien</h2>
+  <p>Nunca se baja solo. Tu compañero te recibe en los últimos metros y se queda contigo hasta que respiras.</p>
+  <form id="formulario">
+    <fieldset><legend>¿Hasta dónde quieres bajar?</legend>
+      <label><input type="radio" name="curso" value="0"><span>5 m</span></label>
+      <label><input type="radio" name="curso" value="1" checked><span>12 m</span></label>
+      <label><input type="radio" name="curso" value="2"><span>20 m</span></label>
+      <label><input type="radio" name="curso" value="3"><span>30 m</span></label></fieldset>
+    <p class="curso" aria-live="polite" id="elegido"><b>Nivel 1</b><span>Dos días, hasta 12 m</span><strong>$260</strong></p>
+    <button class="boton" type="submit">Copiar mi reserva</button>
+    <p class="nota" id="estado">Es una demostración: la reserva no se envía a ningún sitio.</p>
+  </form>
+</div></section>
+</main>
+</body>
+</html>

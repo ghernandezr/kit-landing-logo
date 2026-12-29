@@ -46,7 +46,7 @@ function pintarControles() {
   document.querySelectorAll('[data-pastel]').forEach(b => { b.disabled = pedido.pasteles === (b.dataset.pastel > 0 ? PASTELES_MAX : 0); });
 }
 
-function pintar() { pintarMesa(); pintarTicket(); pintarControles(); }
+function pintar() { pintarMesa(); Mesa3D.sentar(pedido.gente); pintarTicket(); pintarControles(); }
 
 async function copiar() {
   const texto = ['Pedido para La Ronda', ...lineas().map(([t, p]) => `${t}: ${dinero(p)}`), `Total: ${dinero(total())}`].join('\n');
@@ -70,6 +70,7 @@ document.getElementById('formulario').addEventListener('change', ({ target }) =>
 document.getElementById('formulario').addEventListener('submit', evento => evento.preventDefault());
 document.getElementById('copiar').addEventListener('click', copiar);
 
+Mesa3D.empezar(document.getElementById('lienzo'));
 vaciarTacitas();
 // Dos cuadros después, para que se vea llenarse la primera ronda.
 requestAnimationFrame(() => requestAnimationFrame(pintar));

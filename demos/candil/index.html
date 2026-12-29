@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Candil, lámparas de papel plisado (demostración)</title>
+<meta name="description" content="Demostración con un negocio inventado: un taller de lámparas de papel en el que tiras del cordón y se enciende la página.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#18162B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%2318162B' d='M0 0h100v100H0z'/%3E%3Cpath fill='%23FFC46B' d='M34 22h32l18 50H16z'/%3E%3Cpath stroke='%23FFC46B' stroke-width='4' d='M62 72v20'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../comun/barra.css">
+<link rel="stylesheet" href="estilo.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../../skills/landing-pages/piezas/_three/three.min.js" defer></script>
+<script src="../comun/escena.js" defer></script>
+<script src="papel.js" defer></script>
+<script src="lampara3d.js" defer></script>
+<script src="candil.js" defer></script>
+</head>
+<body class="noche">
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<nav class="demo-barra" aria-label="Demos"><a href="../../#demos"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M17 10H4M9 4.5 3.5 10 9 15.5"/></svg>Volver al kit</a><p>Demostración: este negocio es inventado</p><a href="../la-ronda/">Siguiente demo</a></nav>
+<div class="taller">
+<div class="escenario">
+  <canvas id="lampara" aria-hidden="true"></canvas>
+  <svg class="dibujo" viewBox="0 0 400 520" aria-hidden="true"><path d="M200 0v120" stroke="#8B7F9B" stroke-width="3"/><path d="M130 120h140l70 210H60Z" fill="#FFC46B"/><path d="M147 120 95 330M165 120l-35 210M182 120l-18 210M200 120v210M218 120l18 210M235 120l35 210M253 120l52 210" stroke="#D98A36" stroke-width="3"/></svg>
+  <button type="button" class="cordon" id="cordon"><span>Tira del cordón</span></button>
+</div>
+<header class="barra"><a class="marca" href="#contenido">Candil</a><a class="boton" href="#encargo">Encargar</a></header>
+<main id="contenido">
+<section class="portada">
+  <div>
+    <h1>Papel que guarda la luz</h1>
+    <p class="grande">Lámparas plisadas a mano, una por una. Elige la forma y el papel, y tira del cordón.</p>
+    <div class="elegir">
+      <fieldset data-campo="forma"><legend>Forma</legend>
+        <label><input type="radio" name="forma" value="campana" checked><span>Campana</span></label>
+        <label><input type="radio" name="forma" value="globo"><span>Globo</span></label>
+        <label><input type="radio" name="forma" value="reloj"><span>Reloj</span></label></fieldset>
+      <fieldset data-campo="papel" class="papeles"><legend>Papel</legend>
+        <label><input type="radio" name="papel" value="hueso" checked><span style="--p:#F3E6CC">Hueso</span></label>
+        <label><input type="radio" name="papel" value="mamey"><span style="--p:#F0803C">Mamey</span></label>
+        <label><input type="radio" name="papel" value="malva"><span style="--p:#C98BC9">Malva</span></label>
+        <label><input type="radio" name="papel" value="helecho"><span style="--p:#7FB58A">Helecho</span></label></fieldset>
+    </div>
+  </div>
+</section>
+<section class="historia" aria-label="Cómo se hace una lámpara">
+  <div class="paso"><div><h2>Empieza siendo un pliego</h2><p>Papel de algodón, de casi dos metros de largo. Sin cortes ni pegamento a la vista.</p></div></div>
+  <div class="paso"><div><h2>Se pliega a mano</h2><p>Cuarenta y ocho dobleces, todos del mismo ancho. El plisado le da la fuerza.</p></div></div>
+  <div class="paso"><div><h2>Se cierra en redondo</h2><p>Los dos extremos se encuentran y el papel se sostiene solo, sin armazón.</p></div></div>
+  <div class="paso"><div><h2>Y se enciende</h2><p>Cada doblez deja pasar una luz distinta. Por eso no hay dos iguales.</p></div></div>
+</section>
+</main>
+</div>
+<section class="encargo" id="encargo">
+  <h2>Tu lámpara</h2>
+  <form id="formulario">
+    <fieldset><legend>Tamaño</legend>
+      <label><input type="radio" name="talla" value="0"><span>Mesa, 24 cm</span></label>
+      <label><input type="radio" name="talla" value="1" checked><span>Comedor, 40 cm</span></label>
+      <label><input type="radio" name="talla" value="2"><span>Salón, 62 cm</span></label></fieldset>
+    <p class="resumen" aria-live="polite"><span id="resumen">Campana en papel hueso, 40 cm</span><strong id="precio">$165</strong></p>
+    <button class="boton" type="submit">Copiar mi encargo</button>
+    <p id="estado">Es una demostración: el encargo no se envía a ningún sitio.</p>
+  </form>
+</section>
+</body>
+</html>

@@ -2,7 +2,7 @@
 
 - **Oferta:** una colada (café cubano para compartir) repartida en tacitas, para grupos de 2 a 6.
 - **Única acción:** armar el pedido de la mesa.
-- **Idea visual:** la mesa vista desde arriba. Dices cuántos son y aparecen sus tacitas.
+- **Idea visual:** la mesa en 3D. Dices cuántos son y la cafetera les sirve. Sin WebGL queda el dibujo.
 - **Momento grande de movimiento:** el café llena las tacitas una a una.
 
 | Papel | Valor | Por qué |

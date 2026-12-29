@@ -1,0 +1,9 @@
+/* Barra de las demos: siempre a la vista, para poder volver. */
+:root { --barra: 46px; }
+.demo-barra { position: fixed; inset: 0 0 auto; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 16px; height: var(--barra); padding: 0 clamp(12px, 5vw, 88px); background: #14160F; color: #fff; font: 500 .95rem/1.2 system-ui, sans-serif; letter-spacing: 0; }
+.demo-barra a { display: inline-flex; align-items: center; gap: 9px; height: 100%; color: #fff; text-decoration: none; white-space: nowrap; }
+.demo-barra a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.demo-barra a:focus-visible { outline: 3px solid #fff; outline-offset: -4px; }
+.demo-barra svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.demo-barra p { margin: 0; color: #C9CEC8; }
+@media (max-width: 760px) { .demo-barra p { display: none; } }
