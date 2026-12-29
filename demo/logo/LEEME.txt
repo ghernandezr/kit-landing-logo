@@ -1,0 +1,12 @@
+Qué archivo usar
+================
+Web y pantallas ........ la-ronda-completo-color.svg
+Espacios pequeños ...... la-ronda-simbolo-color.svg
+Foto de perfil ......... perfil.png (1024 x 1024)
+Pestaña del navegador .. favicon.ico
+Fondo oscuro o foto .... los que terminan en -blanco
+Un solo color, sellos .. los que terminan en -negro
+Imprenta y camisetas ... los .svg (pide una muestra antes de aprobar el color)
+Word, redes, correo .... los .png (fondo transparente)
+
+No lo estires, no le cambies el color ni le pongas sombra. Deja aire alrededor.
